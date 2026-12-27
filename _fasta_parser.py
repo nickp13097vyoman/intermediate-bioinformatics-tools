@@ -17,7 +17,7 @@ AGACCTATGGAAACTACTTCCTGAAAACAACGTTCTGTCCCCCTTGCCGTCCCAAGCAAT
 sequence = {}
 current_header = ""
 
-for line in fasta_data.strip().splittimes():
+for line in fasta_data.strip().splitlines():
   if line.startwith(">"):
     current_header = line[1:].strip()
     sequence [current_header] = ""
