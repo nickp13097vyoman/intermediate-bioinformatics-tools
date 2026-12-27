@@ -18,7 +18,7 @@ sequence = {}
 current_header = ""
 
 for line in fasta_data.strip().splitlines():
-  if line.startwith(">"):
+  if line.startswith(">"):
     current_header = line[1:].strip()
     sequence [current_header] = ""
   else:
