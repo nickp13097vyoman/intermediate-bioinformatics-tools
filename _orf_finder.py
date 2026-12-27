@@ -25,6 +25,7 @@ else:
         print("end position:  ", i + 3)
         print("ORF length:    ", len(orf_seq), "bp")
         print("ORF sequence:  ", orf_seq)
-        break        
-  else:
-       print("start codon (ATG) found, but no in-frame stop codon detected.")
+        break
+      else:
+        print("start with codon (ATG) but no in-frame stop codon detected.")
+            
