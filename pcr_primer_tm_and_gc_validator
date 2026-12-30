@@ -49,4 +49,4 @@ def check_primer(primer):
         print("3' GC clamp: NOT OK (last base should be G or C)")
 
         # example primer
-        check_primer("ATGCGTACGTAGCTAGCTAC")
+check_primer("ATGCGTACGTAGCTAGCTAC")
