@@ -1,0 +1,52 @@
+# project: PCR primer Tm & GC validator
+# check whether a PCR primer is good for use:
+# length 18-25, GC CONTENT 40-60%, Tm 55-65°C,
+# and a G/C clamp at the 3' end.
+
+def check_primer(primer):
+    primer = primer.upper().strip()
+
+    # remove spaces if the user typeed any primer = primer.replace(" ", "")
+
+    length = len(primer)
+
+    # count base
+    a = primer.count("A")
+    t = primer.count("T")
+    g = primer.count("G")
+    c = primer.count("C")
+
+    # GC content in percent
+    gc_content = (g + c) / length * 100
+
+    # melting temperature (wallace rule, for short primers)
+    tm = 2 * (a + t) + 4 * (g + c)
+
+    print("primer:", primer)
+    print("length:", length, "bp")
+    print("GC content:", round(gc_content, 2),"%")
+    print("Tm:", tm, "C")
+
+    # validation checks
+    if 18 <= length <= 25:
+        print("length: ok")
+    else:
+         print("length: NOT OK (should be 18-25 bp)")
+
+    if 40 <= gc_content <= 60:
+        print("GC content: OK")
+    else:
+         print("GC content: NOT OK (should be 40-6-%)")
+
+    if 55 <= tm <= 65:
+        print("Tm: OK")
+    else:
+        print("Tm: NOT OK (should be 55-65 c)")
+
+    if primer[-1] in "GC"
+        print("3' GC clamp: OK")
+    else:
+        print("3' GC clamp: NOT OK (last base should be G or C)")
+
+  # example primer
+  check_primer("ATGCGTACGTAGCTAGCTAC")
