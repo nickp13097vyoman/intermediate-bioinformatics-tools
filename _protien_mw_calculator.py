@@ -25,6 +25,6 @@ if len(protein_seq) > 1:
   total_wieght -= (len(protein_seq) - 1) * 18.015
 
 print("\n--- protien mass result  ---")
-print("protein length: ", len(protien_seq), "amino acids")
+print("protein length: ", len(protein_seq), "amino acids")
 print("molecular weight: ", round(total_wieght, 2), "Da")
 print("molecular wieght: ", round(total_wieght / 1000, 2), "kDa")
